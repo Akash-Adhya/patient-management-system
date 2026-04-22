@@ -1,0 +1,5 @@
+### GET patient document to example server
+
+GET http://localhost:4004/api-docs/patients
+
+###

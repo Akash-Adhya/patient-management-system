@@ -1,0 +1,5 @@
+### GET request to fetch the docs for the auth microservice
+
+GET http://localhost:4004/api-docs/auth
+
+###

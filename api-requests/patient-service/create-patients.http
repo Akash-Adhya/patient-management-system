@@ -1,0 +1,13 @@
+### POST request to create new patients
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "testing kafka analytics service 2",
+  "email": "testing_analytics_service_2@example.com",
+  "address": "sri karthikeya pg, Banglore",
+  "dateOfBirth": "2000-01-01",
+  "registeredDate": "2024-01-01"
+}
+
+###
